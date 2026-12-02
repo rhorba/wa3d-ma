@@ -121,6 +121,9 @@
 - Security: PDF kept in gitignored .sources/, hash logged; no new hosts
 - Status: pass
 
+### [2026-12-02 10:00] [VERIFY] — session 2026-11-27 logs (chore/logs-2026-12-02)
+- Tests: n/a, logs only (no data or code change); main CI green fb98a40 (run 46815721596)
+- Security: no code, data or dependency change; public URLs only
 ### [2026-12-05 20:55] [VERIFY] — cross-spawn override ^7.1.0 (GHSA-ghv9-86vm-4v8m)
 - Tests: 283 passed / 0 failed (23 files). Lint 0, typecheck 0.
 - Security: pnpm audit --audit-level=critical exit 0 (critical cleared). Lockfile diff: only cross-spawn 7.0.6 -> 7.1.0.

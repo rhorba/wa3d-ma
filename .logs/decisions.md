@@ -161,6 +161,9 @@
 ### [2026-11-24] DECIDED — EMO vs ENE rule: option A (user)
 - Never compare EMO and ENE figures. 2021-2026 verdicts use the last annual ENE figure (2025, HCP 2026-02-03). 2026-2031 compares EMO to EMO. Settles the 2 employment V-14 (activite-femmes-trente-pourcent, emploi-million-postes). The other 3 V-14 (croissance, Gini, pauvrete) are unrelated and stay open.
 
+### [2026-11-27] DECISION — 45-day re-verification timing: A (defer, combine with PLF 2027 pass)
+- Options: A defer to ~12-08 and combine with PLF 2027 final-vote update; B 43 entries now; C all 57 now + again after vote.
+- Picked: A (user). Rationale: 0 stale today, first expiry 12-17; one source read covers both PLF notes and lastVerified.
 ### [2026-12-05] DECISION — ship cross-spawn 7.1.0 now; follow-ups
 - Picked (user): ship ^7.1.0 now (clears critical GHSA-ghv9); follow-up PR to ^7.1.1 for high GHSA-w3gc after release-age gate (12-05 23:09Z).
 - Picked (user): @lhci/cli chain highs (ws, zod, extract-zip unpatched, glob) tracked; separate deps PR next session unless Trivy turns CI red.
