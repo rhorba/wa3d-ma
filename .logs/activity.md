@@ -758,3 +758,9 @@
 - Approach: sgg.gov.ma/arabe/BulletinOfficiel.aspx via Chrome (list is JS-rendered; curl gets empty table); new issues since last check: 7561 (2026-11-16), 7562 (2026-11-19). PDFs fetched to scratchpad, pdftotext, grep act numbers.
 - Result: 2.26.838 not in 7561 or 7562 (also no 2.23.1067 / law 58.23 reference). 2026 acts present: 2.26.815/821/822 (ministers' remits, cited), 1.26.91 (appointments), 3.60.26 (signature delegation) -> nothing catalogue-related. No data change; aide-sociale-directe-1000-dirhams stays as is.
 - Verify: text extraction clean (issue headers + act numbers readable); advice only, no code changed.
+
+### [2026-12-02 10:10] CI — PR #115 (logs only) RED: Security scans / pnpm audit critical
+- GHSA-ghv9-86vm-4v8m cross-spawn >=7.0.0 <7.1.0 (command injection on Windows, batch files). Path: eslint 9.39.5 -> cross-spawn 7.0.6 (dev only). Patched 7.1.0+ (latest 7.x: 7.1.2). Not caused by this PR; new advisory affects main too. Awaiting user pick on fix.
+### [2026-12-02] BRAINSTORM — cross-spawn fix: user picked A (override). Awaiting PLAN confirmation.
+### [2026-12-02] PLAN — cross-spawn override: confirmed by user (branch fix/deps-cross-spawn, override ^7.1.0, verify, PR).
+### [2026-12-02] PLAN — cross-spawn override: confirmed by user (branch fix/deps-cross-spawn, override ^7.1.0, verify, PR).
