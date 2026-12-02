@@ -168,3 +168,8 @@
 ### [2026-12-02] DECISION — cross-spawn GHSA-ghv9-86vm-4v8m fix: A (pnpm override)
 - Options: A override >=7.0.0 <7.1.0 -> ^7.1.0; B bump eslint; C ignore as dev-only.
 - Picked: A (user). Rationale: same pattern as minimatch (#111), smallest change, stays in 7.x.
+
+### [2026-12-02] DECISION — cross-spawn: A (wait for 7-day release-age window)
+- pnpm minimum-release-age=10080 blocks 7.1.0 (pub 2026-11-28 18:48Z) / 7.1.1 / 7.1.2. Burst of 5 releases 11-28/29 (incl. 6.0.9, 6.0.10, 8.0.0) argues for keeping the gate.
+- Options: A wait until 12-05 18:48Z; B minimumReleaseAgeExclude cross-spawn; C temporary ignore.
+- Picked: A (user), same as source-map-js 2026-10-06. Security scans stays red; no merges until fixed. Risk accepted: Windows-only, dev-only path (eslint), no batch spawns, no runtime impact.

@@ -346,3 +346,8 @@
 - Completed: Dependabot #18 confirmed fixed (auto-closed 11-26). Wayback retry for agriculture.gov.ma article -> 523 (IA crawler cannot reach origin; site answers 200 locally); local PDF + SHA-256 remains provenance, no more retries. 45-day re-verification: 0 stale today (first expiry 12-17: 43 entries); user picked A = defer to ~12-08 and combine with PLF 2027 final-vote pass. Decree 2.26.838: not in BO 7561 (11-16) or 7562 (11-19).
 - Uncommitted: today's .logs entries on chore/logs-2026-11-26 (branch pushed, no PR yet).
 - Next (~2026-12-08): PLF 2027 final vote -> 8 notes + Batch 1 re-verification (47 entries due 12-17/18); Batch 2 (10 entries due 12-28 / 01-02). BO check for 2.26.838 (newest read: AR 7562). Commit logs + VERIFY (Coverage n/a, logs only) + PR. 3 V-14 (HCP annual ~Feb 2027).
+
+### [2026-12-02] SESSION_END
+- Completed: 11-27 logs committed on chore/logs-2026-12-02 (#112 already merged) -> PR #115. CI red: GHSA-ghv9-86vm-4v8m cross-spawn critical via eslint (dev only). Fix = pnpm override ^7.1.0, blocked by 7-day release-age gate; user picked wait.
+- Next (>= 2026-12-05 18:48Z): branch fix/deps-cross-spawn from main, add "cross-spawn@>=7.0.0 <7.1.0": "^7.1.0", pnpm install, audit clean, VERIFY + coverage, PR, CI green, merge, then rebase/re-run #115. No merges before.
+- Then (~2026-12-08): PLF 2027 final vote -> 8 notes + Batch 1 re-verification (47 due 12-17/18); Batch 2 (10 due 12-28/01-02). BO check 2.26.838 (newest read AR 7562). 3 V-14 (HCP ~Feb 2027).

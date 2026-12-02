@@ -764,3 +764,4 @@
 ### [2026-12-02] BRAINSTORM — cross-spawn fix: user picked A (override). Awaiting PLAN confirmation.
 ### [2026-12-02] PLAN — cross-spawn override: confirmed by user (branch fix/deps-cross-spawn, override ^7.1.0, verify, PR).
 ### [2026-12-02] PLAN — cross-spawn override: confirmed by user (branch fix/deps-cross-spawn, override ^7.1.0, verify, PR).
+### [2026-12-02] EXECUTE — cross-spawn override attempted: pnpm kept 7.0.6 (release-age gate); package.json reverted, nothing committed on fix/deps-cross-spawn. Paused per decision A until 2026-12-05 18:48Z.
