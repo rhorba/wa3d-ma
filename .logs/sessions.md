@@ -351,3 +351,4 @@
 - Completed: 11-27 logs committed on chore/logs-2026-12-02 (#112 already merged) -> PR #115. CI red: GHSA-ghv9-86vm-4v8m cross-spawn critical via eslint (dev only). Fix = pnpm override ^7.1.0, blocked by 7-day release-age gate; user picked wait.
 - Next (>= 2026-12-05 18:48Z): branch fix/deps-cross-spawn from main, add "cross-spawn@>=7.0.0 <7.1.0": "^7.1.0", pnpm install, audit clean, VERIFY + coverage, PR, CI green, merge, then rebase/re-run #115. No merges before.
 - Then (~2026-12-08): PLF 2027 final vote -> 8 notes + Batch 1 re-verification (47 due 12-17/18); Batch 2 (10 due 12-28/01-02). BO check 2.26.838 (newest read AR 7562). 3 V-14 (HCP ~Feb 2027).
+- Reminder: Google Calendar event 2026-12-05 19:00 UTC (cross-spawn fix steps in description).
