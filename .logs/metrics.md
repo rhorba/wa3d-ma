@@ -98,3 +98,4 @@
 - [2026-11-26] Coverage: 99.83% (594/595, 283 tests) — fix/deps-minimatch-picomatch
 - [2026-11-26] Coverage: n/a — logs-only session close
 - [2026-11-26] Coverage: n/a — logs-only (archive fallback)
+- [2026-12-02] Coverage: n/a — logs-only (session 2026-11-27 entries)
