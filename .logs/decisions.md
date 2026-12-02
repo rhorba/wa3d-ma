@@ -164,6 +164,10 @@
 ### [2026-11-27] DECISION — 45-day re-verification timing: A (defer, combine with PLF 2027 pass)
 - Options: A defer to ~12-08 and combine with PLF 2027 final-vote update; B 43 entries now; C all 57 now + again after vote.
 - Picked: A (user). Rationale: 0 stale today, first expiry 12-17; one source read covers both PLF notes and lastVerified.
+
+### [2026-12-02] DECISION — cross-spawn GHSA-ghv9-86vm-4v8m fix: A (pnpm override)
+- Options: A override >=7.0.0 <7.1.0 -> ^7.1.0; B bump eslint; C ignore as dev-only.
+- Picked: A (user). Rationale: same pattern as minimatch (#111), smallest change, stays in 7.x.
 ### [2026-12-05] DECISION — ship cross-spawn 7.1.0 now; follow-ups
 - Picked (user): ship ^7.1.0 now (clears critical GHSA-ghv9); follow-up PR to ^7.1.1 for high GHSA-w3gc after release-age gate (12-05 23:09Z).
 - Picked (user): @lhci/cli chain highs (ws, zod, extract-zip unpatched, glob) tracked; separate deps PR next session unless Trivy turns CI red.
