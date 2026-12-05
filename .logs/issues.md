@@ -120,3 +120,9 @@
 - Tests: n/a, logs only (no data or code change); main CI green 98ac014
 - Security: PDF kept in gitignored .sources/, hash logged; no new hosts
 - Status: pass
+
+### [2026-12-05 20:55] [VERIFY] — cross-spawn override ^7.1.0 (GHSA-ghv9-86vm-4v8m)
+- Tests: 283 passed / 0 failed (23 files). Lint 0, typecheck 0.
+- Security: pnpm audit --audit-level=critical exit 0 (critical cleared). Lockfile diff: only cross-spawn 7.0.6 -> 7.1.0.
+- Remaining (not critical, pre-existing on main): new cross-spawn high GHSA-w3gc-668g-rf8f (needs >=7.1.1, release-age gate clears 2026-12-05 23:09Z); @lhci/cli dev chain highs: ws GHSA-37g9-w4hg-h9qr, zod GHSA-mrhx-c7xc-m3w5, extract-zip GHSA-jmr9-qjv8-65gv + GHSA-7pqw-9j4j-h8q3 (no patch); glob moderate; minimatch low.
+- Status: pass
