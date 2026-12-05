@@ -775,3 +775,8 @@
 
 ### [2026-12-05 20:35] [PLAN] — cross-spawn fix
 - 3 batches: fix (branch, override, install) / VERIFY (audit, lint, typecheck, tests+coverage) / SHIP (PR, CI green, user merges, rebase #115). User confirmed: "start".
+
+### [2026-12-05 21:15] [SHIP] — cross-spawn override ^7.1.0 (GHSA-ghv9-86vm-4v8m)
+- Summary: fix/deps-cross-spawn @ 8268bf5 pushed -> PR #116. Awaiting user merge.
+- CI: PR #116 all 11 checks GREEN incl. Security scans (first push hit a transient DNS error, retry ok).
+- Status: complete (merge pending)
