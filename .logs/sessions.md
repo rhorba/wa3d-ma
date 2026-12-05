@@ -355,3 +355,9 @@
 
 ### [2026-12-05 20:30] SESSION_START
 - Resumed from 2026-12-02 SESSION_END. Release-age gate for cross-spawn 7.1.0 cleared at 18:48Z. User: continue with cross-spawn fix.
+
+### [2026-12-05] SESSION_END
+- Completed: cross-spawn override ^7.1.0 -> PR #116 (CI green, merged 2e6ec06), clears critical GHSA-ghv9. #115 rebased on main (log conflicts kept both sides, chronological), pushed.
+- Next (>= 2026-12-05 23:09Z): fix/deps-cross-spawn-7.1.1 from main: override "cross-spawn@>=7.0.0 <7.1.1": "^7.1.1" for high GHSA-w3gc-668g-rf8f; VERIFY + coverage, PR, CI green, merge.
+- Then: separate deps PR for @lhci/cli dev chain highs (ws >=8.23.0 / >=7.5.14, zod >=4.6.6 check major, glob; extract-zip unpatched -> watch). Sooner if Trivy turns CI red.
+- Then (~2026-12-08): PLF 2027 final vote -> 8 notes + Batch 1 re-verification (47 due 12-17/18); Batch 2 (10 due 12-28/01-02). BO check 2.26.838 (newest read AR 7562). 3 V-14 (HCP ~Feb 2027).

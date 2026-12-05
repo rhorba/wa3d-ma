@@ -100,3 +100,4 @@
 - [2026-11-26] Coverage: n/a — logs-only (archive fallback)
 - [2026-12-02] Coverage: n/a — logs-only (session 2026-11-27 entries)
 - [2026-12-05] Coverage: 99.83% (statements; branches 96.87%, functions 100%, lines 100%) — fix/deps-cross-spawn
+- [2026-12-05] Coverage: n/a — logs-only branch (PR #115); suite on rebased tree still 99.83%
