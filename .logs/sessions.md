@@ -352,3 +352,6 @@
 - Next (>= 2026-12-05 18:48Z): branch fix/deps-cross-spawn from main, add "cross-spawn@>=7.0.0 <7.1.0": "^7.1.0", pnpm install, audit clean, VERIFY + coverage, PR, CI green, merge, then rebase/re-run #115. No merges before.
 - Then (~2026-12-08): PLF 2027 final vote -> 8 notes + Batch 1 re-verification (47 due 12-17/18); Batch 2 (10 due 12-28/01-02). BO check 2.26.838 (newest read AR 7562). 3 V-14 (HCP ~Feb 2027).
 - Reminder: Google Calendar event 2026-12-05 19:00 UTC (cross-spawn fix steps in description).
+
+### [2026-12-05 20:30] SESSION_START
+- Resumed from 2026-12-02 SESSION_END. Release-age gate for cross-spawn 7.1.0 cleared at 18:48Z. User: continue with cross-spawn fix.

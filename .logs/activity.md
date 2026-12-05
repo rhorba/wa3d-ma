@@ -765,3 +765,13 @@
 ### [2026-12-02] PLAN — cross-spawn override: confirmed by user (branch fix/deps-cross-spawn, override ^7.1.0, verify, PR).
 ### [2026-12-02] PLAN — cross-spawn override: confirmed by user (branch fix/deps-cross-spawn, override ^7.1.0, verify, PR).
 ### [2026-12-02] EXECUTE — cross-spawn override attempted: pnpm kept 7.0.6 (release-age gate); package.json reverted, nothing committed on fix/deps-cross-spawn. Paused per decision A until 2026-12-05 18:48Z.
+
+### [2026-12-05 20:30] [UNDERSTAND] — cross-spawn GHSA-ghv9-86vm-4v8m fix
+- Track: Standard (security dependency fix, ends in a push). Lead: DevOps/DevSecOps. No new env vars.
+- Scope: pnpm override only; PR #115 unblocks after merge.
+
+### [2026-12-05 20:30] [BRAINSTORM] — cross-spawn fix
+- Already decided 2026-12-02 (decisions.md): A pnpm override, waited for release-age window. No re-litigation.
+
+### [2026-12-05 20:35] [PLAN] — cross-spawn fix
+- 3 batches: fix (branch, override, install) / VERIFY (audit, lint, typecheck, tests+coverage) / SHIP (PR, CI green, user merges, rebase #115). User confirmed: "start".
