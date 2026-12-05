@@ -60,3 +60,7 @@
 
 ### [2026-11-13] RISK
 - HCP replaced ENE with EMO ("chomage strict", "emploi contre revenu"). Programme targets (unemployment 7 %, female activity 21.2 %, 1 M jobs) were written against ENE-era series; annual 2026 figures (~Feb 2027) may not be comparable with baselines. Decide the series rule before entering 2026 values.
+
+### [2026-12-05] RISK — new dev-only highs after cross-spawn fix
+- cross-spawn GHSA-w3gc-668g-rf8f (high, Windows command injection, eslint path) needs 7.1.1 (gate clears 12-05 23:09Z).
+- @lhci/cli chain: ws, zod, extract-zip (unpatched), glob. Dev/CI only, no runtime impact. CI gate is audit critical; Trivy reported 0 on 12-02 but may flag highs once its DB updates.
