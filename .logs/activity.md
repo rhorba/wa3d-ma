@@ -737,3 +737,46 @@
 ### [2026-11-26] EXECUTE — A failed: archive.ph wip/y1SrS ended "Not Found (yet?)", search "No results" (crawler gets no answer, same as Wayback 504). V-7 archive.ph change written + tested (283 pass) then discarded, not committed. B: user saved PDF via Chrome print; .sources/agriculture-campagne-2026-2027-beni-mellal-2026-11-26.pdf 972 598 B, SHA-256 d8da2c84b252b5c731c107ba0f3ac587f9eefc600026ec845a6484168772dfd2; text matches evidence (540 000 ha 2026-2027, 1 M ha 2030, dated 10/11/2026). archiveUrl stays empty (V-7 accepts web.archive.org only). Main CI green after #111 merge (run 45792846741); Dependabot #18 still open pending rescan.
 ### [2026-11-26] [SHIP] — logs: archive fallback (chore/logs-2026-11-26)
 - Status: complete, logs-only PR
+
+### [2026-11-27 10:00] [QUICK] — Dependabot #18 check + Wayback retry agriculture article
+- Specialist: devops-devsecops / curation
+- Understand: confirm Dependabot #18 auto-closed; retry public archive for semis direct evidence URL.
+- Approach: gh api alert 18; Wayback availability API + one SPN submit (site now answers 200 locally).
+- Result: #18 state=fixed (2026-11-26T09:38Z). Wayback: no snapshots; SPN -> 523 (IA crawler cannot reach origin). Local PDF + SHA-256 remains provenance; archiveUrl stays empty. No further retries planned.
+- Verify: API responses read directly; no code changed.
+
+### [2026-11-27] UNDERSTAND — 45-day re-verification 2026-2031 (Standard)
+- Finding: "due 12-08" deadline is stale. All 57 entries were re-verified early (43 on 11-02, 4 on 11-03, 1 on 11-13, 9 on 11-18). Freshness (V-13, > 45 d) first fires 2026-12-17 (43 entries), then 12-18 (4), 12-28 (1), 01-02 (9). Nothing is stale today.
+- Awaiting user pick on timing.
+
+### [2026-11-27] BRAINSTORM — re-verification timing: user picked A (defer + combine with PLF 2027).
+### [2026-11-27] PLAN — re-verification: start ~2026-12-08 (after PLF final vote ~12-06). Batch 1 PLF 2027 8 notes + 47 entries due 12-17/18; Batch 2 remaining 10 (due 12-28 / 01-02). No work today; nothing to execute/verify/ship for this item.
+
+### [2026-11-27] [QUICK] — BO check for decree 2.26.838
+- Specialist: dba/curation
+- Understand: has decree 2.26.838 (direct social aid 500 -> 600 DH, toward 1 000 DH 2031) been published in the BO?
+- Approach: sgg.gov.ma/arabe/BulletinOfficiel.aspx via Chrome (list is JS-rendered; curl gets empty table); new issues since last check: 7561 (2026-11-16), 7562 (2026-11-19). PDFs fetched to scratchpad, pdftotext, grep act numbers.
+- Result: 2.26.838 not in 7561 or 7562 (also no 2.23.1067 / law 58.23 reference). 2026 acts present: 2.26.815/821/822 (ministers' remits, cited), 1.26.91 (appointments), 3.60.26 (signature delegation) -> nothing catalogue-related. No data change; aide-sociale-directe-1000-dirhams stays as is.
+- Verify: text extraction clean (issue headers + act numbers readable); advice only, no code changed.
+
+### [2026-12-02 10:10] CI — PR #115 (logs only) RED: Security scans / pnpm audit critical
+- GHSA-ghv9-86vm-4v8m cross-spawn >=7.0.0 <7.1.0 (command injection on Windows, batch files). Path: eslint 9.39.5 -> cross-spawn 7.0.6 (dev only). Patched 7.1.0+ (latest 7.x: 7.1.2). Not caused by this PR; new advisory affects main too. Awaiting user pick on fix.
+### [2026-12-02] BRAINSTORM — cross-spawn fix: user picked A (override). Awaiting PLAN confirmation.
+### [2026-12-02] PLAN — cross-spawn override: confirmed by user (branch fix/deps-cross-spawn, override ^7.1.0, verify, PR).
+### [2026-12-02] PLAN — cross-spawn override: confirmed by user (branch fix/deps-cross-spawn, override ^7.1.0, verify, PR).
+### [2026-12-02] EXECUTE — cross-spawn override attempted: pnpm kept 7.0.6 (release-age gate); package.json reverted, nothing committed on fix/deps-cross-spawn. Paused per decision A until 2026-12-05 18:48Z.
+
+### [2026-12-05 20:30] [UNDERSTAND] — cross-spawn GHSA-ghv9-86vm-4v8m fix
+- Track: Standard (security dependency fix, ends in a push). Lead: DevOps/DevSecOps. No new env vars.
+- Scope: pnpm override only; PR #115 unblocks after merge.
+
+### [2026-12-05 20:30] [BRAINSTORM] — cross-spawn fix
+- Already decided 2026-12-02 (decisions.md): A pnpm override, waited for release-age window. No re-litigation.
+
+### [2026-12-05 20:35] [PLAN] — cross-spawn fix
+- 3 batches: fix (branch, override, install) / VERIFY (audit, lint, typecheck, tests+coverage) / SHIP (PR, CI green, user merges, rebase #115). User confirmed: "start".
+
+### [2026-12-05 21:15] [SHIP] — cross-spawn override ^7.1.0 (GHSA-ghv9-86vm-4v8m)
+- Summary: fix/deps-cross-spawn @ 8268bf5 pushed -> PR #116. Awaiting user merge.
+- CI: PR #116 all 11 checks GREEN incl. Security scans (first push hit a transient DNS error, retry ok).
+- Status: complete (merge pending)

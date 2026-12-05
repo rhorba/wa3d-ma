@@ -341,3 +341,23 @@
 - Waiting: PLF 2027 at Chambre des conseillers (deadline ~12-06); decree 2.26.838 not in BO (AR 7560 11-12, FR 7559-bis); 3 V-14 (HCP annual ~Feb 2027).
 - Next: user merges #111 (Dependabot #18 auto-closes). PLF 2027 final vote after ~12-06 -> 8 notes. BO check. Wayback retry or alternate archive. 45-day re-verification of 2026-2031 entries by 12-08.
 - Update 2026-11-26: #111 merged, main CI green. archive.today failed too; local PDF + SHA-256 in .sources (d8da2c84...). Next: retry public archive for the agriculture article; Dependabot #18 auto-close check.
+
+### [2026-11-27] SESSION_END
+- Completed: Dependabot #18 confirmed fixed (auto-closed 11-26). Wayback retry for agriculture.gov.ma article -> 523 (IA crawler cannot reach origin; site answers 200 locally); local PDF + SHA-256 remains provenance, no more retries. 45-day re-verification: 0 stale today (first expiry 12-17: 43 entries); user picked A = defer to ~12-08 and combine with PLF 2027 final-vote pass. Decree 2.26.838: not in BO 7561 (11-16) or 7562 (11-19).
+- Uncommitted: today's .logs entries on chore/logs-2026-11-26 (branch pushed, no PR yet).
+- Next (~2026-12-08): PLF 2027 final vote -> 8 notes + Batch 1 re-verification (47 entries due 12-17/18); Batch 2 (10 entries due 12-28 / 01-02). BO check for 2.26.838 (newest read: AR 7562). Commit logs + VERIFY (Coverage n/a, logs only) + PR. 3 V-14 (HCP annual ~Feb 2027).
+
+### [2026-12-02] SESSION_END
+- Completed: 11-27 logs committed on chore/logs-2026-12-02 (#112 already merged) -> PR #115. CI red: GHSA-ghv9-86vm-4v8m cross-spawn critical via eslint (dev only). Fix = pnpm override ^7.1.0, blocked by 7-day release-age gate; user picked wait.
+- Next (>= 2026-12-05 18:48Z): branch fix/deps-cross-spawn from main, add "cross-spawn@>=7.0.0 <7.1.0": "^7.1.0", pnpm install, audit clean, VERIFY + coverage, PR, CI green, merge, then rebase/re-run #115. No merges before.
+- Then (~2026-12-08): PLF 2027 final vote -> 8 notes + Batch 1 re-verification (47 due 12-17/18); Batch 2 (10 due 12-28/01-02). BO check 2.26.838 (newest read AR 7562). 3 V-14 (HCP ~Feb 2027).
+- Reminder: Google Calendar event 2026-12-05 19:00 UTC (cross-spawn fix steps in description).
+
+### [2026-12-05 20:30] SESSION_START
+- Resumed from 2026-12-02 SESSION_END. Release-age gate for cross-spawn 7.1.0 cleared at 18:48Z. User: continue with cross-spawn fix.
+
+### [2026-12-05] SESSION_END
+- Completed: cross-spawn override ^7.1.0 -> PR #116 (CI green, merged 2e6ec06), clears critical GHSA-ghv9. #115 rebased on main (log conflicts kept both sides, chronological), pushed.
+- Next (>= 2026-12-05 23:09Z): fix/deps-cross-spawn-7.1.1 from main: override "cross-spawn@>=7.0.0 <7.1.1": "^7.1.1" for high GHSA-w3gc-668g-rf8f; VERIFY + coverage, PR, CI green, merge.
+- Then: separate deps PR for @lhci/cli dev chain highs (ws >=8.23.0 / >=7.5.14, zod >=4.6.6 check major, glob; extract-zip unpatched -> watch). Sooner if Trivy turns CI red.
+- Then (~2026-12-08): PLF 2027 final vote -> 8 notes + Batch 1 re-verification (47 due 12-17/18); Batch 2 (10 due 12-28/01-02). BO check 2.26.838 (newest read AR 7562). 3 V-14 (HCP ~Feb 2027).
