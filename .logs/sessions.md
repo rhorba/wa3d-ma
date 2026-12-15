@@ -361,3 +361,9 @@
 - Next (>= 2026-12-05 23:09Z): fix/deps-cross-spawn-7.1.1 from main: override "cross-spawn@>=7.0.0 <7.1.1": "^7.1.1" for high GHSA-w3gc-668g-rf8f; VERIFY + coverage, PR, CI green, merge.
 - Then: separate deps PR for @lhci/cli dev chain highs (ws >=8.23.0 / >=7.5.14, zod >=4.6.6 check major, glob; extract-zip unpatched -> watch). Sooner if Trivy turns CI red.
 - Then (~2026-12-08): PLF 2027 final vote -> 8 notes + Batch 1 re-verification (47 due 12-17/18); Batch 2 (10 due 12-28/01-02). BO check 2.26.838 (newest read AR 7562). 3 V-14 (HCP ~Feb 2027).
+
+### [2026-12-05 21:15] SESSION_END (addendum)
+- #115 closed by user; superseded by #117 (logs, merged 023b090). #116 merged 2e6ec06. main green.
+- Uncommitted: .logs/activity.md + this addendum -> include in next logs PR.
+- Merged branches fix/deps-cross-spawn, chore/logs-2026-12-02 still exist (local + remote); delete on user OK.
+- Next: calendar reminder 2026-12-06 10:00 UTC -> cross-spawn ^7.1.1 (GHSA-w3gc), then @lhci/cli chain PR, then PLF 2027 (~12-08). Full list in SESSION_END above.

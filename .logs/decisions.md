@@ -176,3 +176,7 @@
 ### [2026-12-05] DECISION — ship cross-spawn 7.1.0 now; follow-ups
 - Picked (user): ship ^7.1.0 now (clears critical GHSA-ghv9); follow-up PR to ^7.1.1 for high GHSA-w3gc after release-age gate (12-05 23:09Z).
 - Picked (user): @lhci/cli chain highs (ws, zod, extract-zip unpatched, glob) tracked; separate deps PR next session unless Trivy turns CI red.
+### [2026-12-15] DECISION — deps audit 12-15: Balanced (safe overrides now, @lhci chain next PR)
+- Audit 12-15: cross-spawn high GHSA-w3gc, ws high GHSA-37g9 (7.x+8.x), minimatch low GHSA-3924 = patchable in-major; zod 3 high, glob 7 moderate, extract-zip high x2 = @lhci/cli dev chain, major jump or no patch.
+- Options: Simple (3 in-major overrides) / Balanced (Simple now + @lhci PR next) / Comprehensive (force zod 4, glob 14 under @lhci; likely breaks LHCI).
+- Picked (user): Balanced. Release-age gate (7d) means ws resolves 8.23.1 / 7.5.14, not 8.23.2 / 7.5.15.
