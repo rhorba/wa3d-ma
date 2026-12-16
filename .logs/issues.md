@@ -155,3 +155,8 @@
 - Tests: 283 passed / 0 failed (coverage 99.83%); prettier 0; catalogue:validate 0 errors, 11 warnings (pre-existing).
 - Security: data only; sources on gov.ma allowlist (sgg.gov.ma, cg.gov.ma).
 - Status: pass
+
+### [2026-12-16 12:00] [VERIFY] — re-verification Batch 2, lastVerified 2026-12-16 on 13 entries (chore/data-2026-12-16)
+- Tests: 283 passed / 0 failed (coverage 99.83%); prettier 0; catalogue:validate 0 errors, 11 warnings (pre-existing 2021-2026).
+- Security: data only (date field); no new sources or URLs.
+- Status: pass

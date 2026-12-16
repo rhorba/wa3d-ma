@@ -814,3 +814,23 @@
 
 ### [2026-12-16 09:25] [EXECUTE] — data moved to chore/data-2026-12-15
 - PR #118 merged 2026-12-16 08:44Z. Branched from origin/main 8174aa7; stash applied cleanly (first `stash -u` failed on a locked empty tests/unit/, retried without -u; backup stash kept until merge).
+
+### [2026-12-16 09:45] [SHIP] — PR #119 chore(data): PLF 2027 re-verification 2026-12-15
+- Pushed chore/data-2026-12-15; CI 11/11 green (catalogue, e2e, real-data smoke, lighthouse, security, coverage gate, Vercel). OPEN awaiting user merge.
+
+### [2026-12-16 10:00] [UNDERSTAND] — re-verification Batch 2
+- "10 due 12-28/01-02" = aide-sociale (already re-verified 12-15) + 9 entries from 2026-11-18 (agriculture/employment, V-13 on 2027-01-02). Also pending: 7 partial (last verified 11-02/11-03, V-13 from 2026-12-17) and 8 entries from 2021-2026 (V-13 since 11-30/12-11). 3 V-14 on 2021-2026 wait for HCP annual data (~Feb 2027).
+- BRAINSTORM: scope options A (9) / B (9+7) / C (9+7+8) presented; awaiting user pick.
+
+### [2026-12-16 10:15] [PLAN] — re-verification Batch 2 (16 entries), awaiting user confirmation
+- Window: BO and councils through 2026-12-16 (12-15 sweep covered up to BO 7568 bis / council 12-10 / ministers 12-14); ministry sites for the 16 entries, with no date limit since each entry was last verified.
+- Steps: 1) read commitment text 2) read sources (web-fetch, Wayback for cg.gov.ma) 3) worksheet .verification/reverification-2026-12-16.md with A/B/no change 4) user approves edits -> apply, validate/test, VERIFY, PR, CI.
+### [2026-12-16 10:20] [EXECUTE] — PLAN confirmed by user; start reading the 16 entries
+
+### [2026-12-16 11:00] [EXECUTE] — Batch 2 sources read (6 web-fetch readers); worksheet .verification/reverification-2026-12-16.md
+- 1 B (premiere-experience: minister 12-07, 100 000/yr under "أول عقد شغل", announcement), 0 A, rest no change. 5 still partial (apprentissage, guichet, renouvelables, aéroports, Jorf Lasfar).
+- Unreadable by fetch: BO listing (JS), OFPPT (timeout), AMDIE (403), invest.gov.ma (TLS), ONDA (403), mtl.gov.ma (DNS), mem.gov.ma (timeout), anp.org.ma (JS).
+
+### [2026-12-16 11:40] [EXECUTE] — Batch 2 browser pass (user's Chrome)
+- BO: no issue after 7568-bis (gap closed). ANP and AMDIE read, nothing relevant. ONDA (Cloudflare bot check, not completed), mem.gov.ma and ofppt.ma (do not load) still unread.
+- Result: 13 checked/no change, 3 partial (aeroports, energies-renouvelables, apprentissage). Proposed: lastVerified 2026-12-16 on 13; awaiting user approval.
