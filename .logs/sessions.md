@@ -367,3 +367,17 @@
 - Uncommitted: .logs/activity.md + this addendum -> include in next logs PR.
 - Merged branches fix/deps-cross-spawn, chore/logs-2026-12-02 still exist (local + remote); delete on user OK.
 - Next: calendar reminder 2026-12-06 10:00 UTC -> cross-spawn ^7.1.1 (GHSA-w3gc), then @lhci/cli chain PR, then PLF 2027 (~12-08). Full list in SESSION_END above.
+
+### [2026-12-15 10:20] SESSION_END
+- Done: PR #118 (cross-spawn ^7.1.1, ws ^7.5.14/^8.23.0, minimatch ^11.0.10), audit 8 -> 4, CI 11/11 green, awaiting user merge. Deleted merged branches fix/deps-cross-spawn, chore/logs-2026-12-02 (local; remote already gone).
+- Decided: @lhci/cli -> 0.17.0 in one PR once release-age gate clears (12-16 23:20Z); calendar reminder 2026-12-17 10:00 UTC.
+- Issue: local `pnpm build` fails on Windows (React Client Manifest, CommitmentFilters) on main too; CI fine. Suspect OneDrive path. Unfixed.
+- Uncommitted: .logs (activity SHIP #118, decisions, this entry) -> include in @lhci PR.
+- Next: 1) merge #118 (user) 2) @lhci 0.17.0 PR 3) local build issue (optional) 4) PLF 2027 (overdue from ~12-08).
+
+### [2026-12-15 14:30] SESSION_END (supersedes 10:20 entry)
+- Shipped: PR #118 deps (cross-spawn ^7.1.1, ws ^7.5.14/^8.23.0, minimatch ^11.0.10), CI 11/11 green, OPEN awaiting user merge. Merged branches fix/deps-cross-spawn, chore/logs-2026-12-02 deleted.
+- @lhci/cli: bump to 0.17.0 after gate clears 12-16 23:20Z (calendar 12-17 10:00 UTC) -> audit 0.
+- PLF 2027: Loi de finances 60.26 published BO 7568 bis (2026-12-11, dahir 1.26.95). Decree 2.26.838 published BO 7567 (2026-12-07, 600 DH). Council 12-03: bills 067.26/069.26/070.26 (survivors 100 %, min pension raisable by decree). Worksheet .verification/reverification-2026-12-15.md (local, gitignored).
+- UNCOMMITTED in working tree on branch fix/deps-audit-2026-12-15 (do NOT commit there): 41 data files (4 evidence: IR, amazighe, aide-sociale, pension-veuve; lastVerified 2026-12-15 on 41) + .logs (activity, decisions, corrections, issues, sessions). Script: scratchpad plf/apply.cjs (may be cleared).
+- Next: 1) user merges #118 2) git stash -u; switch to main, pull; branch chore/data-2026-12-15; stash pop (resolve .logs append conflicts keeping both); re-run validate/test; PR, CI green 3) @lhci 0.17.0 PR (12-17) 4) remaining 10 re-verifications (due 12-28 / 01-02) + 7 partial (industry, transport, digital, energy, investment; V-13 from 12-17) 5) local Windows build issue (optional).

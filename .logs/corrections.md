@@ -15,3 +15,6 @@
 
 ### [2026-11-18] CORRECTION — PLF 2027 amendment count
 - 2026-11-14 SESSION_END said "59 of 291 amendments accepted" (press). Official committee report p4: 287 submitted, 59 accepted, 116 rejected, 112 withdrawn. Whole-bill first-reading adoption (Hespress only on 11-14) now confirmed by chambredesrepresentants.ma.
+
+### [2026-12-15] CORRECTION — "Loi de finances 2027 not in BO" was wrong
+- First pass searched BO text for "قانون المالية"; extracted text uses a different alef form ("املالية"), so 0 hits; 7 hits on "60.26" in 7568 bis were overlooked. Table of contents of 7568 bis shows dahir 1.26.95 (2026-12-10) promulgating loi de finances 60.26, p. 9530. Worksheet rewritten on BO basis before any user review or data edit. Lesson: search BO by act number and read the table of contents, not by phrase.
