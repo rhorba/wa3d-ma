@@ -191,3 +191,9 @@
 - Old "pas encore adopté" notes: leave as dated; new facts as new entries (IR, amazighe, decree 2.26.838, pension veuve).
 - pension-minimale: no entry until an amount is set by decree/law.
 - 7 partial entries: lastVerified stays 2026-11-02 (V-13 from 12-17). 40 + aide-sociale -> 2026-12-15.
+
+### [2026-12-16 10:10] DECISION — re-verification Batch 2 scope: option B
+- 9 entries due 2027-01-02 + 7 partial entries (V-13 from 2026-12-17) = 16, all 2026-2031. 8 entries from 2021-2026 deferred.
+
+### [2026-12-16 11:50] DECISION — Batch 2 data edits approved by user
+- lastVerified 2026-12-16 on 13 checked entries; 3 partial (aeroports, energies-renouvelables, apprentissage) keep their dates. premiere-experience: no evidence until a decree or formal launch.
