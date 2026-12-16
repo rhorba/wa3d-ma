@@ -134,3 +134,14 @@
 - Tests: 283 passed / 0 failed. Lint 0. Diff vs main: .logs only.
 - Security: pnpm audit --audit-level=critical exit 0 (cross-spawn 7.1.0 from main).
 - Status: pass
+
+### [2026-12-15] ISSUE — local `pnpm build` fails on Windows (pre-existing)
+- "Could not find the module ...components/filters/CommitmentFilters.tsx#CommitmentFilters in the React Client Manifest" during prerender.
+- Reproduced on main (stash + frozen install), so not caused by deps change. CI (Linux) builds fine. Suspect OneDrive/space path on Windows. Not fixed; local lhci smoke blocked, relying on CI lighthouse job.
+
+### [2026-12-15 12:00] [VERIFY] — overrides cross-spawn ^7.1.1, ws ^7.5.14/^8.23.0, minimatch ^11.0.10
+- Tests: 283 passed / 0 failed (23 files). Lint 0, typecheck 0.
+- Security: pnpm audit 8 -> 4 advisories; cleared cross-spawn GHSA-w3gc, ws GHSA-37g9 (x2), minimatch GHSA-3924. Critical: 0. Lockfile diff: only cross-spawn 7.1.2, minimatch 11.0.11, ws 7.5.14 / 8.23.1.
+- Remaining (@lhci/cli dev chain, next PR): extract-zip x2 (no patch), zod 3 GHSA-mrhx, glob 7 GHSA-c6wh.
+- lhci smoke: local build blocked by pre-existing Windows issue above; covered by CI lighthouse job.
+- Status: pass

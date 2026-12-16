@@ -780,3 +780,13 @@
 - Summary: fix/deps-cross-spawn @ 8268bf5 pushed -> PR #116. Awaiting user merge.
 - CI: PR #116 all 11 checks GREEN incl. Security scans (first push hit a transient DNS error, retry ok).
 - Status: complete (merge pending)
+
+### [2026-12-05 21:05] [SHIP] — logs PR #117 (supersedes closed #115)
+- #115 closed by user 20:47Z; reopen refused after force-push, so new PR #117 from chore/logs-2026-12-02 @ 29d74f8.
+- CI: PR #117 all 11 checks GREEN incl. Security scans. MERGEABLE. Awaiting user merge.
+- Calendar reminder created: 2026-12-06 10:00 UTC, cross-spawn 7.1.1 follow-up steps.
+- Status: complete (merge pending). Entry uncommitted, goes in next session's logs PR.
+- [2026-12-05 21:10] PR #117 merged by user.
+
+### [2026-12-15] SESSION_START — resume from 2026-12-05; Standard track, deps security
+- [UNDERSTAND] pnpm audit shows 8 advisories (0 critical; CI gate is critical-only so main green). Decision -> decisions.md.
