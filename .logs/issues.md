@@ -145,3 +145,13 @@
 - Remaining (@lhci/cli dev chain, next PR): extract-zip x2 (no patch), zod 3 GHSA-mrhx, glob 7 GHSA-c6wh.
 - lhci smoke: local build blocked by pre-existing Windows issue above; covered by CI lighthouse job.
 - Status: pass
+
+### [2026-12-15] [VERIFY] — data re-verification 2026-12-15 (uncommitted, not shipped)
+- Tests: 283 passed / 0 failed; lint 0; prettier 0; catalogue:validate 0 errors, 11 warnings (all pre-existing, 2021-2026 V-13/V-14); catalogue:links OK except known OECD 403.
+- Security: data only; sources on gov.ma allowlist (sgg.gov.ma, cg.gov.ma).
+- Status: pass (re-run after rebase on main before shipping)
+
+### [2026-12-16 09:30] [VERIFY] — data re-verification 2026-12-15, rebased on main (chore/data-2026-12-15)
+- Tests: 283 passed / 0 failed (coverage 99.83%); prettier 0; catalogue:validate 0 errors, 11 warnings (pre-existing).
+- Security: data only; sources on gov.ma allowlist (sgg.gov.ma, cg.gov.ma).
+- Status: pass

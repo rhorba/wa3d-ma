@@ -790,3 +790,27 @@
 
 ### [2026-12-15] SESSION_START — resume from 2026-12-05; Standard track, deps security
 - [UNDERSTAND] pnpm audit shows 8 advisories (0 critical; CI gate is critical-only so main green). Decision -> decisions.md.
+
+### [2026-12-15 12:30] [SHIP] — fix/deps-audit-2026-12-15 -> PR #118
+- Overrides: cross-spawn ^7.1.1, ws ^7.5.14/^8.23.0, minimatch ^11.0.10. Audit 8 -> 4 (rest = @lhci chain).
+- CI: PR #118 all 11 checks GREEN incl. Lighthouse (ws consumer) and Security scans (run 49513317166). Awaiting user merge.
+- Housekeeping: merged branches fix/deps-cross-spawn, chore/logs-2026-12-02 deleted locally (remote already auto-deleted).
+- Status: complete (merge pending). Entry uncommitted, goes in next PR.
+
+### [2026-12-15] UNDERSTAND — PLF 2027 final adoption + re-verification Batch 1 (Standard, data)
+- Official: chambredesrepresentants.ma bill page PLF n° 60.26: 1st reading adopted 2026-11-14 (179/126/0); 2nd reading (23 texts from Chambre des conseillers, transferred 12-04) adopted in plenary 2026-12-07 (191/128/8). Final parliamentary adoption done; promulgation / BO publication not yet checked.
+- Sources: 2nd-reading text Projet_loi_Lec_2_60.26_0.pdf, report RapportL2-PLF2027_0.pdf (not yet read).
+- Scope: 8 in_progress notes (2026-2031) saying "pas encore adopté" + 47 entries V-13 due 12-17/18. 2021-2026 verdicts (Awrach, préscolaire) cite PLF Note figures, not adoption status.
+### [2026-12-15] PLAN — PLF 2027: B1 adopted-text check (8 measures, BO), B2 re-verify 47, checkpoint worksheet, B3 data PR. User confirmed.
+### [2026-12-15] EXECUTE — PLF B1: adopted-text check
+- 2nd-reading AR text (scanned, read as images): CGI 73-I unchanged (60 000 exempt, 10/20/30); 247-XXXXVII 60 000 exempt 2027-2030; art. 8-9 regions 5 % IS/IR; art. 13 amazighe fund from 2027-01-01. Loi de finances 2027 not in BO (newest 7568-bis 12-11).
+- Found: decree 2.26.838 published BO 7567 (2026-12-07) p. 8986: minimum direct social aid 600 DH. Wayback 20261215140316.
+- Worksheet .verification/reverification-2026-12-15.md (Batch 1). Wayback SPN 520 for chambredesrepresentants.ma.
+### [2026-12-15] EXECUTE — PLF B1 (corrected): Loi de finances 2027 published BO 7568 bis (2026-12-11), dahir 1.26.95; art. 73-I p. 9544, 247-XXXXVII p. 9554-9555, art. 8-9 p. 9569, art. 13 p. 9570 confirmed. Wayback 20261215140447. Worksheet Batch 1 rewritten. Proposal: 3 new evidence entries (IR, amazighe fund, decree 2.26.838); decision A/B on 6 old notes pending user.
+### [2026-12-15] EXECUTE — PLF B2: sweep 11-26 -> 12-15 for 47 entries
+- BO 7563-7568 bis TOC; cg.gov.ma councils 11-26, 12-03, 12-10 + Conseil des ministres 12-14 (slug URLs; node ids stop at 13118); homepages HCP, MEN, santé, MHPV, équipement, maroc.ma, tourisme, emploi.
+- A: pension-veuve (bills 067.26 CMR + 069.26 CNSS, 100 % survivors, council 12-03, Wayback 20261215140820). B: pension-minimale (067.26/070.26 minimum raisable by decree, no amount); tourisme 17.4 M end Oct. 7 partial (industry, transport, digital, energy, investment).
+- Checkpoint: worksheet ready for user review; no data edits.
+
+### [2026-12-16 09:25] [EXECUTE] — data moved to chore/data-2026-12-15
+- PR #118 merged 2026-12-16 08:44Z. Branched from origin/main 8174aa7; stash applied cleanly (first `stash -u` failed on a locked empty tests/unit/, retried without -u; backup stash kept until merge).

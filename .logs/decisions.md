@@ -180,3 +180,14 @@
 - Audit 12-15: cross-spawn high GHSA-w3gc, ws high GHSA-37g9 (7.x+8.x), minimatch low GHSA-3924 = patchable in-major; zod 3 high, glob 7 moderate, extract-zip high x2 = @lhci/cli dev chain, major jump or no patch.
 - Options: Simple (3 in-major overrides) / Balanced (Simple now + @lhci PR next) / Comprehensive (force zod 4, glob 14 under @lhci; likely breaks LHCI).
 - Picked (user): Balanced. Release-age gate (7d) means ws resolves 8.23.1 / 7.5.14, not 8.23.2 / 7.5.15.
+### [2026-12-15] DECISION — @lhci/cli chain: Balanced (wait for 0.17.0)
+- Dry-resolve: 0.16.1 (gate-ok) clears extract-zip x2 + zod 3, leaves glob 7 moderate; 0.17.0 (gate clears 12-16 23:20Z) -> audit 0. Both: Lighthouse 12 -> 13 (score risk vs 0.95 gate, CI decides).
+- Options: Simple 0.16.1 now + 0.17 later / Balanced wait, one PR to 0.17.0 / Now: minimumReleaseAgeExclude.
+- Picked (user): Balanced. Calendar reminder 2026-12-17 10:00 UTC. Risk accepted until then: dev-only chain, 0 critical, CI green.
+### [2026-12-15] DECISION — PLF 2027 adopted (2nd reading 12-07): Balanced
+- Options: Simple (reword 8 notes + lastVerified 47) / Balanced (check 8 measures vs adopted 2nd-reading text + report, worksheet, one data PR) / Wait for BO (~12-31).
+- Picked (user): Balanced. BO citation added later as a one-line source update.
+### [2026-12-15] DECISION — re-verification 12-15 data scope (user)
+- Old "pas encore adopté" notes: leave as dated; new facts as new entries (IR, amazighe, decree 2.26.838, pension veuve).
+- pension-minimale: no entry until an amount is set by decree/law.
+- 7 partial entries: lastVerified stays 2026-11-02 (V-13 from 12-17). 40 + aide-sociale -> 2026-12-15.
