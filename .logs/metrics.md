@@ -105,3 +105,4 @@
 - [2026-12-16] Coverage: 99.83% (statements; branches 96.87%, functions 100%, lines 100%) — chore/data-2026-12-15 (data-only)
 - [2026-12-16] Coverage: 99.83% (statements; branches 97.18%, functions 100%, lines 100%) — chore/data-2026-12-16 (data-only)
 - [2026-12-17] Coverage: 99.83%
+- [2026-12-17] Coverage: 99.83%

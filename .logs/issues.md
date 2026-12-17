@@ -166,3 +166,8 @@
 - Security: pnpm audit "No known vulnerabilities found"; closes Dependabot #30 (critical) and #26 (medium)
 - Lighthouse: not run locally (Windows build issue), CI lighthouse job is the check
 - Status: pass
+
+### [2026-12-17 11:35] [VERIFY] — lastVerified 2026-12-17 on energies-renouvelables + aeroports
+- Tests: 283 passed / 0 failed; lint clean; catalogue:validate 0 errors, 11 known warnings (8 V-13 2021-2026, 3 V-14), none on edited entries
+- Security: data-only change (2 date fields), no code or dependencies touched
+- Status: pass

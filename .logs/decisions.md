@@ -200,3 +200,9 @@
 
 ### [2026-12-17 09:10] [BRAINSTORM] — dev dependency security bump
 - Options: A one PR (vite ^8.3.8 + @lhci/cli 0.17.0), B two PRs, C wider devDep refresh. User picked A.
+
+### [2026-12-17 10:40] [DECISION] — aeroports left partial (option C)
+- ONDA Cloudflare / mtl.gov.ma down: aeroports keeps lastVerified 2026-11-03 and goes V-13 stale on 12-19, like the 8 entries from 2021-2026. energies-renouvelables -> lastVerified 2026-12-17 in a small data PR.
+
+### [2026-12-17 11:25] [DECISION] — aeroports checked after ONDA read (replaces option C)
+- User approved lastVerified 2026-12-17 on energies-renouvelables and aeroports. apprentissage keeps 2026-11-18.

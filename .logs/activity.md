@@ -846,3 +846,16 @@
 
 ### [2026-12-17 09:30] [EXECUTE] — bumps applied
 - vite 8.3.4 -> 8.4.2 (^8.3.8), @lhci/cli 0.15.1 -> 0.17.0 (glob 7.2.3 removed from tree), override semver@>=6.0.0 <6.3.2 -> ^6.3.2 (added with user approval).
+
+### [2026-12-17 09:50] [SHIP] — PR #122 fix(deps): vite 8.4.2, @lhci/cli 0.17.0, semver override
+- Pushed fix/deps-vite-lhci; CI 11/11 green (lighthouse passes on lhci 0.17.0). OPEN awaiting user merge. Closes Dependabot #30 (critical) + #26 on merge.
+- Status: complete
+
+### [2026-12-17 10:00] [UNDERSTAND] — retry 3 partial sources (Standard, continuation of Batch 2)
+- aeroports (ONDA, mtl.gov.ma), energies-renouvelables (mem.gov.ma), apprentissage (ofppt.ma). Window: since each entry's lastVerified (11-03 / 11-18). BRAINSTORM/PLAN: same method as Batch 2 browser pass (user picked "yes"): read in user's Chrome, record in worksheet, propose edits for approval.
+
+### [2026-12-17 10:30] [EXECUTE] — retry pass: mem.gov.ma read; ONDA, mtl.gov.ma, OFPPT still unreadable
+- energies-renouvelables: mem.gov.ma 11-03 to 12-09 read (4 full, rest titles), no figure -> checked, no change. aeroports: ONDA Cloudflare check (not completed), mtl.gov.ma no page. apprentissage: ofppt.ma down. Worksheet section "Retry pass 2026-12-17".
+
+### [2026-12-17 11:15] [EXECUTE] — ONDA read after Cloudflare check cleared on its own
+- Communiqués de presse 2026: newest 10-23, nothing since aeroports lastVerified 11-03. mtl.gov.ma still down. Proposed to user: aeroports -> checked, no change (replaces option C).
