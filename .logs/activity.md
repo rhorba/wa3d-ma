@@ -834,3 +834,15 @@
 ### [2026-12-16 11:40] [EXECUTE] — Batch 2 browser pass (user's Chrome)
 - BO: no issue after 7568-bis (gap closed). ANP and AMDIE read, nothing relevant. ONDA (Cloudflare bot check, not completed), mem.gov.ma and ofppt.ma (do not load) still unread.
 - Result: 13 checked/no change, 3 partial (aeroports, energies-renouvelables, apprentissage). Proposed: lastVerified 2026-12-16 on 13; awaiting user approval.
+
+### [2026-12-16 12:20] [SHIP] — PR #120 chore(data): re-verification batch 2, 2026-12-16
+- Pushed chore/data-2026-12-16; CI 11/11 green. OPEN awaiting user merge. Dependabot #26 (glob <=14.0.5, medium, dev) open since 12-05.
+
+### [2026-12-17 09:05] [UNDERSTAND] — dev dependency security bump
+- Standard track (ship). Open Dependabot: #30 vite 8.3.4 critical (GHSA-p4f5-76q4-ffq7, dev server RCE, >=8.3.0 <8.3.7, direct devDep + vitest peer), #26 glob 7.2.3 medium (@lhci/cli 0.15.1 -> chrome-launcher 0.13 -> rimraf 3). Fixes: vite ^8.3.8, @lhci/cli 0.17.0. No env vars.
+
+### [2026-12-17 09:15] [PLAN] — dev dependency security bump (option A), confirmed by user
+- B1 branch fix/deps-vite-lhci, bump vite ^8.3.8 + @lhci/cli 0.17.0, pnpm install. B2 lint/typecheck/test+coverage/audit (Lighthouse via CI, local Windows build issue). B3 commit, push, PR, watch CI.
+
+### [2026-12-17 09:30] [EXECUTE] — bumps applied
+- vite 8.3.4 -> 8.4.2 (^8.3.8), @lhci/cli 0.15.1 -> 0.17.0 (glob 7.2.3 removed from tree), override semver@>=6.0.0 <6.3.2 -> ^6.3.2 (added with user approval).

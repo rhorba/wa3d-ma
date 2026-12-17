@@ -197,3 +197,6 @@
 
 ### [2026-12-16 11:50] DECISION — Batch 2 data edits approved by user
 - lastVerified 2026-12-16 on 13 checked entries; 3 partial (aeroports, energies-renouvelables, apprentissage) keep their dates. premiere-experience: no evidence until a decree or formal launch.
+
+### [2026-12-17 09:10] [BRAINSTORM] — dev dependency security bump
+- Options: A one PR (vite ^8.3.8 + @lhci/cli 0.17.0), B two PRs, C wider devDep refresh. User picked A.
