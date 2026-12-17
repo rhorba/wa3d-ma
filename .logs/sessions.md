@@ -381,3 +381,13 @@
 - PLF 2027: Loi de finances 60.26 published BO 7568 bis (2026-12-11, dahir 1.26.95). Decree 2.26.838 published BO 7567 (2026-12-07, 600 DH). Council 12-03: bills 067.26/069.26/070.26 (survivors 100 %, min pension raisable by decree). Worksheet .verification/reverification-2026-12-15.md (local, gitignored).
 - UNCOMMITTED in working tree on branch fix/deps-audit-2026-12-15 (do NOT commit there): 41 data files (4 evidence: IR, amazighe, aide-sociale, pension-veuve; lastVerified 2026-12-15 on 41) + .logs (activity, decisions, corrections, issues, sessions). Script: scratchpad plf/apply.cjs (may be cleared).
 - Next: 1) user merges #118 2) git stash -u; switch to main, pull; branch chore/data-2026-12-15; stash pop (resolve .logs append conflicts keeping both); re-run validate/test; PR, CI green 3) @lhci 0.17.0 PR (12-17) 4) remaining 10 re-verifications (due 12-28 / 01-02) + 7 partial (industry, transport, digital, energy, investment; V-13 from 12-17) 5) local Windows build issue (optional).
+
+### [2026-12-16 12:40] SESSION_END
+- Shipped: #118 deps (merged 08:44Z), #119 PLF 2027 re-verification (41 entries), #120 re-verification Batch 2 (lastVerified 2026-12-16 on 13). All CI green, all merged by user. Local branches + backup stash cleaned.
+- Batch 2 worksheet .verification/reverification-2026-12-16.md (local). premiere-experience: minister 12-07, 100 000/yr "أول عقد شغل" — no evidence until decree/launch (user).
+- Partial (dates unchanged): aeroports + energies-renouvelables (lastVerified 11-03, V-13 from 12-19; ONDA Cloudflare check, mem.gov.ma down), apprentissage (11-18, V-13 from 01-03; ofppt.ma down).
+- UNCOMMITTED on main: .logs (activity SHIP #120, sessions) -> next logs PR.
+- Next: 1) @lhci/cli 0.17.0 PR on 12-17 (clears Dependabot #26 glob 7.2.3, dev) 2) retry ONDA / mem.gov.ma / OFPPT before 12-19 3) 8 entries 2021-2026 (V-13) 4) 3 V-14 wait for HCP annual (~Feb 2027) 5) local Windows build issue (optional).
+
+### [2026-12-17 09:00] SESSION_START
+- Resumed from SESSION_END 2026-12-16 12:40. User: continue with next steps (lhci 0.17.0 PR first).

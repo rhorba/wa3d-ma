@@ -18,3 +18,6 @@
 
 ### [2026-12-15] CORRECTION — "Loi de finances 2027 not in BO" was wrong
 - First pass searched BO text for "قانون المالية"; extracted text uses a different alef form ("املالية"), so 0 hits; 7 hits on "60.26" in 7568 bis were overlooked. Table of contents of 7568 bis shows dahir 1.26.95 (2026-12-10) promulgating loi de finances 60.26, p. 9530. Worksheet rewritten on BO basis before any user review or data edit. Lesson: search BO by act number and read the table of contents, not by phrase.
+
+### [2026-12-17 09:25] [SCOPE] — semver override added to dependency PR
+- pnpm audit found semver 6.3.1 moderate ReDoS (GHSA-rfgr-cjwv-66j6, published 12-15, dev via eslint-plugin-import, already on main, no Dependabot alert yet). User approved adding one override line to the same PR.

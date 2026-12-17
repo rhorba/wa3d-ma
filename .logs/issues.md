@@ -160,3 +160,9 @@
 - Tests: 283 passed / 0 failed (coverage 99.83%); prettier 0; catalogue:validate 0 errors, 11 warnings (pre-existing 2021-2026).
 - Security: data only (date field); no new sources or URLs.
 - Status: pass
+
+### [2026-12-17 09:35] [VERIFY] — vite 8.4.2, @lhci/cli 0.17.0, semver override
+- Tests: 283 passed / 0 failed (23 files); lint 0 issues; typecheck clean
+- Security: pnpm audit "No known vulnerabilities found"; closes Dependabot #30 (critical) and #26 (medium)
+- Lighthouse: not run locally (Windows build issue), CI lighthouse job is the check
+- Status: pass
