@@ -859,3 +859,7 @@
 
 ### [2026-12-17 11:15] [EXECUTE] — ONDA read after Cloudflare check cleared on its own
 - Communiqués de presse 2026: newest 10-23, nothing since aeroports lastVerified 11-03. mtl.gov.ma still down. Proposed to user: aeroports -> checked, no change (replaces option C).
+
+### [2026-12-17 11:50] [SHIP] — PR #123 chore(data): re-verification retry pass, 2026-12-17
+- Pushed chore/data-2026-12-17; CI 11/11 green. OPEN awaiting user merge. energies-renouvelables + aeroports lastVerified 2026-12-17.
+- Status: complete

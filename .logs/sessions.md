@@ -391,3 +391,10 @@
 
 ### [2026-12-17 09:00] SESSION_START
 - Resumed from SESSION_END 2026-12-16 12:40. User: continue with next steps (lhci 0.17.0 PR first).
+
+### [2026-12-17 11:55] SESSION_END
+- Shipped: #122 deps (vite 8.4.2, @lhci/cli 0.17.0, semver override; merged 10:11Z; closes Dependabot #30 critical + #26), #123 data retry pass (energies-renouvelables + aeroports lastVerified 12-17), CI 11/11 green on both. #123 OPEN awaiting merge.
+- ONDA Cloudflare check clears on its own after ~1 min (no interaction). mem.gov.ma articles: Pages/CommuniquesDePresse_DD_MM_YYYY.html (list cards have no working links).
+- Still down: ofppt.ma (apprentissage, V-13 from 2027-01-03), mtl.gov.ma. Worksheet row "onda.ma" of 12-16 browser pass reconstructed after a sed slip (.verification/ untracked).
+- UNCOMMITTED on main after merge: .logs (SHIP #123, this entry) -> next logs PR.
+- Next: 1) retry OFPPT before 01-03 2) 8 entries 2021-2026 (V-13) 3) 3 V-14 wait for HCP annual (~Feb 2027) 4) local Windows build issue (optional).
